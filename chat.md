@@ -1,13 +1,12 @@
-# Streak — project memory
+# Beyond the 5 — project memory
 
-Habit tracker app ("Streak"), English UI, vintage brown theme with dark/light switch.
+Editorial geopolitics and international organisations guide. English language; dark diplomatic navy with restrained gold accents.
 
 ## Features
-- Habits with streaks, categories (Health, Productivity, Wellbeing), category filters
-- Quick picks (22 presets) with category tabs and search
-- Daily reminder + per-habit reminder times (browser notifications)
-- Statistics panel with charts; Settings with dark mode switch
-- Shared top nav with logo; favicon from logo
+- P5 explainer and permanent member overview
+- Searchable, filterable directory of international organisations
+- Organisation detail dialogs with founding year, membership, region, and type
+- Responsive editorial landing page
 
 ## Log
-- 2026-11-11: Uploaded file contained only "Hi" — no task to carry out. Routine package security update applied.
+- 2026-12-16: Replaced the previous Streak homepage with Beyond the 5 concept and interactive organisation explorer.

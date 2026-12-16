@@ -78,16 +78,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Streak — daily habits and streaks" },
+      { title: "Beyond the 5 — A wider view of world affairs" },
       {
         name: "description",
-        content: "Track your habits day by day and keep your streak alive.",
+        content: "Explore the organisations and ideas shaping global affairs.",
       },
-      { name: "author", content: "Streak" },
-      { property: "og:title", content: "Streak — daily habits and streaks" },
+      { name: "author", content: "Beyond the 5" },
+      { property: "og:title", content: "Beyond the 5 — A wider view of world affairs" },
       {
         property: "og:description",
-        content: "Track your habits day by day and keep your streak alive.",
+        content: "Explore the organisations and ideas shaping global affairs.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -134,9 +134,9 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <header className="border-b border-border bg-background/90 backdrop-blur">
         <nav className="mx-auto flex h-16 w-full max-w-3xl items-center px-5 sm:px-8" aria-label="Main navigation">
-          <Link to="/" className="flex items-center gap-3 font-display text-lg font-bold text-foreground">
-            <img src="/logo.svg" alt="Streak logo" className="h-9 w-9 rounded-lg" />
-            <span>Streak</span>
+          <Link to="/" className="flex items-center gap-3 font-display text-sm font-bold tracking-[0.16em] text-foreground">
+            <span className="grid h-8 w-8 place-items-center border border-primary text-primary">B5</span>
+            <span>BEYOND <span className="text-primary">THE</span> 5</span>
           </Link>
         </nav>
       </header>
